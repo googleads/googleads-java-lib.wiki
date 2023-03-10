@@ -3,7 +3,7 @@ The client library includes a `ReportDownloader` utility for Ad Manager. This pa
 
 For examples of how to construct and issue report requests, see the following folders:
 
-* Ad Manager: [examples/admanager_axis/src/main/java/admanager/axis/v201708/reportservice](https://github.com/googleads/googleads-java-lib/tree/main/examples/admanager_axis/src/main/java/admanager/axis/v201708/reportservice)
+* Ad Manager: [examples/admanager_axis/src/main/java/admanager/axis/v202302/reportservice](https://github.com/googleads/googleads-java-lib/tree/main/examples/admanager_axis/src/main/java/admanager/axis/v202302/reportservice)
 
 **Note:** Several of the examples below make use of [Guava I/O utilities](https://github.com/google/guava/wiki/IOExplained).
 
