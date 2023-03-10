@@ -8,28 +8,14 @@ credentials.
 Follow the steps for the product you're using to generate a **service account ID
 and a *JSON key file**, then come back to this page.
 
->   If you're an AdWords user, please note that this flow requires a
-    [Google Apps Domain](https://apps.google.com).
-
-*   [AdWords](https://developers.google.com/adwords/api/docs/guides/authentication#setting_up_service_account_access)
-*   [DFP](https://developers.google.com/doubleclick-publishers/docs/authentication#service)
+*   [Ad Manager](https://developers.google.com/ad-manager/docs/authentication#service)
 
 ### Step 2 - Setting up the client library
 
-#### AdWords
-
-In your `ads.properties` file, set the full path to your JSON key file, and the
-email address of the user to impersonate:
-
-```
-api.adwords.jsonKeyFilePath=INSERT_PATH_TO_JSON_KEY_FILE_HERE
-api.adwords.serviceAccountUser=INSERT_SERVICE_ACCOUNT_USER_HERE
-```
-
-#### DFP
+#### Ad Manager
 
 In your `ads.properties` file, set the full path to your JSON key file:
 
 ```
-api.dfp.jsonKeyFilePath=INSERT_PATH_TO_JSON_KEY_FILE_HERE
+api.admanager.jsonKeyFilePath=INSERT_PATH_TO_JSON_KEY_FILE_HERE
 ```

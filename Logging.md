@@ -39,8 +39,7 @@ The library includes the following loggers:
 
 ## SOAP loggers
 
-    com.google.api.ads.adwords.lib.client.AdWordsServiceClient.soapXmlLogger
-    com.google.api.ads.dfp.lib.client.DfpServiceClient.soapXmlLogger
+    com.google.api.ads.dfp.lib.client.AdManagerServiceClient.soapXmlLogger
 
 Logs incoming and outgoing SOAP requests/responses. SOAP requests and
 responses are logged as WARN for exceptions and INFO for all other requests.
@@ -48,33 +47,10 @@ You can configure your logging framework to accept logs on these parameters.
 
 ## SOAP request info loggers
 
-    com.google.api.ads.adwords.lib.client.AdWordsServiceClient.requestInfoLogger
-    com.google.api.ads.dfp.lib.client.DfpServiceClient.requestInfoLogger
+    com.google.api.ads.dfp.lib.client.AdManagerServiceClient.requestInfoLogger
 
 Logs a single line summary of each request from the client library that includes information such as the
 timestamp, service, method, endpoint URL, and success or failure of the request.
-
-## Product-specific loggers
-
-### AdWords
-
-**AdWords** has the following additional loggers.
-
-* [Reporting](https://developers.google.com/adwords/api/docs/guides/reporting):
-
-    `com.google.api.ads.adwords.lib.utils.report_download`
-
-  Logs reporting requests and responses using the [levels described above](#overview).
-  Detail messages do not include the contents of successful report responses
-  since they may be extremely large.
-
-* [BatchJob](https://developers.google.com/adwords/api/docs/guides/batch-jobs) requests:
-
-    `com.google.api.ads.adwords.lib.utils.batch_job`
-
-  Logs batch job uploads and downloads using the [levels described above](#overview).
-  Detail messages do not include the contents of successful for batch job
-  downloads since they may be extremely large.
 
 # Using log4j with the example projects
 To make it easier to enable logging in the example projects, each example project includes the log4j dependencies required at runtime, as well as two sample configuration files that enable the `INFO` level on all loggers.
@@ -83,7 +59,7 @@ To make it easier to enable logging in the example projects, each example projec
    * `log4j.tofiles.properties` - Logs to files. To use this configuration, set the `log4j.configuration` system property to `log4j.tofiles.properties`.
 
 ## If you are using jars
-If you downloaded a file like `adwords-axis-jars-and-examples-v.vv.vv.tar.gz`, it will already include:
+If you downloaded a file like `admanager-axis-jars-and-examples-v.vv.vv.tar.gz`, it will already include:
 
    * log4j dependencies in its `src/lib` folder
    * a default `log4j.properties` config file in its `src` folder
@@ -92,7 +68,7 @@ If you downloaded a file like `adwords-axis-jars-and-examples-v.vv.vv.tar.gz`, i
 Simply make sure that both the jars in `src/lib` and the `src/log4j.properties` file are in your classpath.
 
 ## If you are using maven
-If you downloaded a file like `adwords-axis-maven-and-examples-v.vv.vv.tar.gz`, it will already include:
+If you downloaded a file like `admanager-axis-maven-and-examples-v.vv.vv.tar.gz`, it will already include:
 
    * log4j dependencies in its `pom.xml` file
    * a default `log4j.properties` config file in its `src/main/resources` folder

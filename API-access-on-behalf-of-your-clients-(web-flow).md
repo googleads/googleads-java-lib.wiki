@@ -4,12 +4,11 @@ This guide will walk you through how to setup OAuth2 for API access on behalf of
 
 Follow the steps for the product you're using to generate a **client ID and secret**, then come back to this page.
 
-* [AdWords](https://developers.google.com/adwords/api/docs/guides/authentication#webapp)
-* [DFP](https://developers.google.com/doubleclick-publishers/docs/authentication#webapp)
+* [Ad Manager](https://developers.google.com/ad-manager/docs/authentication#webapp)
 
 ### Step 2 - Setting up the client library
 
-If you are authorizing on behalf of multiple users then you need to build the OAuth2 sign-in flow into your application as part of adding OAuth2 support to your application. This involves three steps:
+If you authorizing on behalf of multiple users then you need to build OAuth2 sign-in flow into your application as part of adding OAuth2 support for your application. This involves three steps:
 
 1. Implement an AbstractAuthorizationCodeServlet
 
@@ -21,5 +20,4 @@ If you are authorizing on behalf of multiple users then you need to build the OA
 
 You can refer to the advanced OAuth example for the product you're using for a full example:
 
-* [AdWords](https://github.com/googleads/googleads-java-lib/blob/master/examples/adwords_axis/src/main/java/adwords/axis/auth/AdvancedCreateCredentialFromScratch.java)
-* [DFP](https://github.com/googleads/googleads-java-lib/blob/master/examples/dfp_axis/src/main/java/dfp/axis/auth/AdvancedCreateCredentialFromScratch.java)
+* [Ad Manager](https://github.com/googleads/googleads-java-lib/blob/main/examples/admanager_axis/src/main/java/admanager/axis/auth/AdvancedCreateCredentialFromScratch.java)
